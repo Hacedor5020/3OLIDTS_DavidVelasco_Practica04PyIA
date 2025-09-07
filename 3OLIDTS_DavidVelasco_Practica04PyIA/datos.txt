@@ -1,0 +1,7 @@
+Nombres: david
+Apellidos: velasco
+Edad: 456 años
+Estatura: 132
+Teléfono: 789
+Género: Hombre
+
